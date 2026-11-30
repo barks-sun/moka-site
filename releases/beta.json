@@ -1,1 +1,28 @@
-null
+{
+  "version": "0.8.1-beta.99",
+  "buildNumber": 99,
+  "releasedAt": "2026-11-30",
+  "releaseNotes": [
+    "新增「拾页」桌面小组件。五种风格均可从小组件列表直接添加横版或方版。",
+    "多条回顾时可用左右按钮翻页，每张小组件独立记住页码。",
+    "桌面书摘与当前资料库「那年今日」同步，保留正式版已有书摘。图库预览标明为示例。"
+  ],
+  "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
+  "android": {
+    "packageId": "com.efonly.moka",
+    "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.1-beta.99-99/moka-android-arm64-v8a.apk",
+    "fileName": "moka-android-arm64-v8a.apk",
+    "sha256": "235fc33c70380e97eea3181a899911659dbf80e56017c9a6d63cafcada73486e",
+    "checksumUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.1-beta.99-99/SHA256SUMS.txt",
+    "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
+    "packages": {
+      "arm64-v8a": {
+        "abi": "arm64-v8a",
+        "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.1-beta.99-99/moka-android-arm64-v8a.apk",
+        "fileName": "moka-android-arm64-v8a.apk",
+        "sha256": "235fc33c70380e97eea3181a899911659dbf80e56017c9a6d63cafcada73486e",
+        "versionCode": 2099
+      }
+    }
+  }
+}
