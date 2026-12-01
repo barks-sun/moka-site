@@ -1,27 +1,28 @@
 {
-  "version": "0.8.0",
-  "buildNumber": 96,
-  "releasedAt": "2026-11-23",
+  "version": "0.8.1",
+  "buildNumber": 106,
+  "releasedAt": "2026-12-01",
   "releaseNotes": [
-    "新增藏书票。打开书籍详情，用封面和自己写的一句话制作横版或竖版图片。",
-    "藏书票提供九种配色，可选显示读完日期和序号底纹，并记住上次的排版设置。",
-    "书摘和藏书票都可以拖动文字位置，拖右下角可同时缩放字号和行距。"
+    "新增「拾页」桌面小组件，在桌面就能翻看「那年今日」的书摘，点正文可回到墨卡继续读。",
+    "小组件提供六种风格，点书封就能切换，也可以在设置中调整摘文字体和卡面透明度。",
+    "长按漫读卡片分享时，可以先预览完整图片。",
+    "想提前体验新功能，可在「设置 → 版本与更新」开启「接收 Beta 版更新」。"
   ],
   "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
   "android": {
     "packageId": "com.efonly.moka",
-    "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.0-96/moka-android-arm64-v8a.apk",
+    "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.1-106/moka-android-arm64-v8a.apk",
     "fileName": "moka-android-arm64-v8a.apk",
-    "sha256": "9a9ae3e6dd9a144c36011dcded975093a087fd8e2d3e99f0b0d31c012d0d3049",
-    "checksumUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.0-96/SHA256SUMS.txt",
+    "sha256": "0673b5813355e0055eb75af18036e6e0d8dc3be58b7aab41c97c1bd04b8bee40",
+    "checksumUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.1-106/SHA256SUMS.txt",
     "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
     "packages": {
       "arm64-v8a": {
         "abi": "arm64-v8a",
-        "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.0-96/moka-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.1-106/moka-android-arm64-v8a.apk",
         "fileName": "moka-android-arm64-v8a.apk",
-        "sha256": "9a9ae3e6dd9a144c36011dcded975093a087fd8e2d3e99f0b0d31c012d0d3049",
-        "versionCode": 2096
+        "sha256": "0673b5813355e0055eb75af18036e6e0d8dc3be58b7aab41c97c1bd04b8bee40",
+        "versionCode": 2106
       }
     }
   }
