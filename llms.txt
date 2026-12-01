@@ -37,7 +37,7 @@ Android 最新版还支持查看和检查微信读书接口版本、拖动贴边
 - [官方下载页](https://moka.efonly.cc/download.html): iPhone 与 Android 下载入口、设备兼容说明和 APK 校验方式。
 - [App Store（中国大陆）](https://apps.apple.com/cn/app/%E5%A2%A8%E5%8D%A1-moka/id6775122875): 当前可访问的 iPhone 版官方商店页面、可用版本与系统要求；下载受 Apple 账号所在地区的可用性限制。
 - [Android 正式版发布信息](https://moka.efonly.cc/releases/latest.json)：官网下载页与默认更新检查使用的正式版清单，含 APK 链接及 SHA-256 校验值。
-- [Android Beta 发布信息](https://moka.efonly.cc/releases/beta.json)：当前测试版提供五种「拾页」桌面小组件，可选横版或方版，并通过左右按钮翻阅资料库中的「那年今日」书摘。默认只检查正式版。在「设置 → 版本与更新」开启「接收 Beta 版更新」后，自动和手动检查均会查找测试版。
+- [Android Beta 发布信息](https://moka.efonly.cc/releases/beta.json)：当前测试版提供一个「拾页」桌面小组件入口。点书封切换六种风格，点箭头翻页，点正文回到拾页中的当前书摘。可调整卡片高度，并在应用设置中选择字体和卡面透明度。默认只检查正式版。在「设置 → 版本与更新」开启「接收 Beta 版更新」后，自动和手动检查均会查找测试版。
 
 ## Optional
 
