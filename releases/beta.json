@@ -1,28 +1,26 @@
 {
-  "version": "0.8.1-beta.104",
-  "buildNumber": 104,
+  "version": "0.8.1-beta.105",
+  "buildNumber": 105,
   "releasedAt": "2026-12-01",
   "releaseNotes": [
-    "桌面添加「拾页」后，点书封即可切换六种风格，包括新配色「玫瑰笺」。拖动小组件边框可调整高度。",
-    "在「设置 → 阅读与显示 → 拾页小组件」选择摘文字体，或拖动滑杆调整卡面透明度（0%～100%）。",
-    "点正文回到拾页会定位到当前书摘，并保留阅读足迹。翻页箭头更容易点中，点日期或页码不会打开 App。",
-    "长按漫游卡片分享时，可先预览完整图片。"
+    "拾页小组件的两个翻页箭头各有一层淡淡的圆形底色，日期保留在左下角。",
+    "优化从拾页小组件打开墨卡、再从最近任务中划走应用后，回到桌面继续翻页的体验。"
   ],
   "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
   "android": {
     "packageId": "com.efonly.moka",
-    "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.1-beta.104-104/moka-android-arm64-v8a.apk",
+    "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.1-beta.105-105/moka-android-arm64-v8a.apk",
     "fileName": "moka-android-arm64-v8a.apk",
-    "sha256": "c0f1e77ca4ba19521f7490df4fb537868ed0fddea347687967a3a491ea6ab3c5",
-    "checksumUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.1-beta.104-104/SHA256SUMS.txt",
+    "sha256": "2cd69c70376c96ed3b22fd3d6e4badd65393066e547380af8c34df3f911b42b7",
+    "checksumUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.1-beta.105-105/SHA256SUMS.txt",
     "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
     "packages": {
       "arm64-v8a": {
         "abi": "arm64-v8a",
-        "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.1-beta.104-104/moka-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.1-beta.105-105/moka-android-arm64-v8a.apk",
         "fileName": "moka-android-arm64-v8a.apk",
-        "sha256": "c0f1e77ca4ba19521f7490df4fb537868ed0fddea347687967a3a491ea6ab3c5",
-        "versionCode": 2104
+        "sha256": "2cd69c70376c96ed3b22fd3d6e4badd65393066e547380af8c34df3f911b42b7",
+        "versionCode": 2105
       }
     }
   }
