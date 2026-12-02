@@ -1,1 +1,27 @@
-null
+{
+  "version": "0.8.2-beta.108",
+  "buildNumber": 108,
+  "releasedAt": "2026-12-02",
+  "releaseNotes": [
+    "修复更新后书摘、书架和「那年今日」可能一直加载的问题。已安装上一测试版的用户可直接覆盖更新，继续使用原有资料库。",
+    "拾页小组件支持按卡片选书或标签漫读，六种卡面均可调节玻璃效果。微信读书可自动跟进整本已导入书籍的新书摘。"
+  ],
+  "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
+  "android": {
+    "packageId": "com.efonly.moka",
+    "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.2-beta.108-108/moka-android-arm64-v8a.apk",
+    "fileName": "moka-android-arm64-v8a.apk",
+    "sha256": "a2e3dd2473f52e50abc05ba279133340bf66d11e1aec36bef850d04d5b985770",
+    "checksumUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.2-beta.108-108/SHA256SUMS.txt",
+    "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
+    "packages": {
+      "arm64-v8a": {
+        "abi": "arm64-v8a",
+        "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.2-beta.108-108/moka-android-arm64-v8a.apk",
+        "fileName": "moka-android-arm64-v8a.apk",
+        "sha256": "a2e3dd2473f52e50abc05ba279133340bf66d11e1aec36bef850d04d5b985770",
+        "versionCode": 2108
+      }
+    }
+  }
+}
