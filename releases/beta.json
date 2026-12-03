@@ -1,26 +1,26 @@
 {
-  "version": "0.8.2-beta.110",
-  "buildNumber": 110,
+  "version": "0.8.2-beta.111",
+  "buildNumber": 111,
   "releasedAt": "2026-12-03",
   "releaseNotes": [
-    "拾页小组件的玻璃卡面更通透，壁纸能从文字周围透出。卡片刷新时会结合壁纸明暗调整字色。",
-    "选择漫读范围时，有缓存的书会显示封面，缺图的书保留书籍图标。"
+    "拾页小组件的玻璃卡面去掉文字阴影，改用半透明底色衬托书摘。墨金保留暖白正文和金色书名。",
+    "精简漫读范围的标题，打开后即可搜索书籍或标签。"
   ],
   "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
   "android": {
     "packageId": "com.efonly.moka",
-    "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.2-beta.110-110/moka-android-arm64-v8a.apk",
+    "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.2-beta.111-111/moka-android-arm64-v8a.apk",
     "fileName": "moka-android-arm64-v8a.apk",
-    "sha256": "782606124375fc86beee194f71a0a7402f162f00d6f3e161eec9878147b47776",
-    "checksumUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.2-beta.110-110/SHA256SUMS.txt",
+    "sha256": "7d3ab6bbad35affc79a6501eb697468c3324ea67d74efb27c4fb23f10cb72b01",
+    "checksumUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.2-beta.111-111/SHA256SUMS.txt",
     "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
     "packages": {
       "arm64-v8a": {
         "abi": "arm64-v8a",
-        "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.2-beta.110-110/moka-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.2-beta.111-111/moka-android-arm64-v8a.apk",
         "fileName": "moka-android-arm64-v8a.apk",
-        "sha256": "782606124375fc86beee194f71a0a7402f162f00d6f3e161eec9878147b47776",
-        "versionCode": 2110
+        "sha256": "7d3ab6bbad35affc79a6501eb697468c3324ea67d74efb27c4fb23f10cb72b01",
+        "versionCode": 2111
       }
     }
   }
