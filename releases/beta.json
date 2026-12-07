@@ -1,26 +1,27 @@
 {
-  "version": "0.8.2-beta.112",
-  "buildNumber": 112,
-  "releasedAt": "2026-12-03",
+  "version": "0.8.3-beta.114",
+  "buildNumber": 114,
+  "releasedAt": "2026-12-07",
   "releaseNotes": [
-    "修复墨卡里已有封面、桌面漫读卡片和选书列表却缺图的问题。",
-    "在墨卡里新加载的书封也会补到已添加的漫读卡片，无需重新添加小组件。"
+    "「那年今日」桌面小组件会在跨日后自动切换到新一天的离线回顾，无需每天打开墨卡。切换时区后也会跟随当地日期更新。",
+    "点小组件书封可以并排预览六种卡面风格，当前风格带有勾选标记。",
+    "在平板等宽屏设备上，浏览书籍和书摘时可以并排查看列表与详情，编辑和分享可使用整个窗口。"
   ],
   "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
   "android": {
     "packageId": "com.efonly.moka",
-    "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.2-beta.112-112/moka-android-arm64-v8a.apk",
+    "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.3-beta.114-114/moka-android-arm64-v8a.apk",
     "fileName": "moka-android-arm64-v8a.apk",
-    "sha256": "eeb162167bf3017f861ae0f9970ce07786dc975fae529371b9b90b5c7e957d49",
-    "checksumUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.2-beta.112-112/SHA256SUMS.txt",
+    "sha256": "6d56715b6da346bd26dfa2ccd759ee8938e805c6c5c9ddeacad4d9ef0bbfedd1",
+    "checksumUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.3-beta.114-114/SHA256SUMS.txt",
     "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
     "packages": {
       "arm64-v8a": {
         "abi": "arm64-v8a",
-        "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.2-beta.112-112/moka-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.3-beta.114-114/moka-android-arm64-v8a.apk",
         "fileName": "moka-android-arm64-v8a.apk",
-        "sha256": "eeb162167bf3017f861ae0f9970ce07786dc975fae529371b9b90b5c7e957d49",
-        "versionCode": 2112
+        "sha256": "6d56715b6da346bd26dfa2ccd759ee8938e805c6c5c9ddeacad4d9ef0bbfedd1",
+        "versionCode": 2114
       }
     }
   }
