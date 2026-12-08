@@ -1,28 +1,27 @@
 {
-  "version": "0.8.2",
-  "buildNumber": 113,
-  "releasedAt": "2026-12-03",
+  "version": "0.8.3",
+  "buildNumber": 115,
+  "releasedAt": "2026-12-08",
   "releaseNotes": [
-    "「拾页」新增漫读。点书封可为每张桌面小组件单独选择书籍或标签，翻阅对应的书摘。",
-    "六种卡面都能开启玻璃效果。漫读卡片和选书列表会显示墨卡已缓存的书封。",
-    "修复小组件从两行拉到四行后偶尔仍显示横版的问题。",
-    "已完整导入的微信读书书籍可自动同步新书摘，部分导入的书仍可手动挑选。"
+    "桌面「那年今日」会在跨日后显示新一天的离线回顾，切换时区也会跟随当地日期。一次打开墨卡可准备接下来两周的内容。",
+    "点「拾页」小组件的书封，可并排预览六种卡面，当前使用的风格带有勾选标记。",
+    "平板和宽屏窗口可并排浏览书籍、书摘列表与详情，编辑与分享时可使用整个窗口。"
   ],
   "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
   "android": {
     "packageId": "com.efonly.moka",
-    "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.2-113/moka-android-arm64-v8a.apk",
+    "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.3-115/moka-android-arm64-v8a.apk",
     "fileName": "moka-android-arm64-v8a.apk",
-    "sha256": "992d158cbccdb4302dd7da9cb9b2e2200cfe30a62d6f2afa1b7d176ab4b0e963",
-    "checksumUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.2-113/SHA256SUMS.txt",
+    "sha256": "fbf80802349c9b956e354c01f4e3c5556f1019b87badbb45fcd5fa52edf45ab9",
+    "checksumUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.3-115/SHA256SUMS.txt",
     "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
     "packages": {
       "arm64-v8a": {
         "abi": "arm64-v8a",
-        "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.2-113/moka-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.3-115/moka-android-arm64-v8a.apk",
         "fileName": "moka-android-arm64-v8a.apk",
-        "sha256": "992d158cbccdb4302dd7da9cb9b2e2200cfe30a62d6f2afa1b7d176ab4b0e963",
-        "versionCode": 2113
+        "sha256": "fbf80802349c9b956e354c01f4e3c5556f1019b87badbb45fcd5fa52edf45ab9",
+        "versionCode": 2115
       }
     }
   }
