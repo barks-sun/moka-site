@@ -1,27 +1,28 @@
 {
-  "version": "0.8.3",
-  "buildNumber": 115,
-  "releasedAt": "2026-12-08",
+  "version": "0.8.4",
+  "buildNumber": 117,
+  "releasedAt": "2026-12-21",
   "releaseNotes": [
-    "桌面「那年今日」会在跨日后显示新一天的离线回顾，切换时区也会跟随当地日期。一次打开墨卡可准备接下来两周的内容。",
-    "点「拾页」小组件的书封，可并排预览六种卡面，当前使用的风格带有勾选标记。",
-    "平板和宽屏窗口可并排浏览书籍、书摘列表与详情，编辑与分享时可使用整个窗口。"
+    "在平板或宽屏窗口中，「拾页」可并排查看那年今日和阅读足迹，左右位置可拖动调整。双栏时，横向轮播会自动切换为叠卡。",
+    "搜索书摘或书架时，拼音选字前保留原列表。横屏输入时，搜索框不再被键盘遮挡。",
+    "按标签打开单本书时会保留筛选条件。删除整本书的书摘前，会提示总数和筛选范围外的条数。",
+    "AI 整理前可预览将要发送的书摘、想法和回响，整理时只会检索本次确认的内容。"
   ],
   "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
   "android": {
     "packageId": "com.efonly.moka",
-    "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.3-115/moka-android-arm64-v8a.apk",
+    "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.4-117/moka-android-arm64-v8a.apk",
     "fileName": "moka-android-arm64-v8a.apk",
-    "sha256": "fbf80802349c9b956e354c01f4e3c5556f1019b87badbb45fcd5fa52edf45ab9",
-    "checksumUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.3-115/SHA256SUMS.txt",
+    "sha256": "10099d02871709b743053386f4b7c10beef9a5af23a3692a8c3aab128add643e",
+    "checksumUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.4-117/SHA256SUMS.txt",
     "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
     "packages": {
       "arm64-v8a": {
         "abi": "arm64-v8a",
-        "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.3-115/moka-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.4-117/moka-android-arm64-v8a.apk",
         "fileName": "moka-android-arm64-v8a.apk",
-        "sha256": "fbf80802349c9b956e354c01f4e3c5556f1019b87badbb45fcd5fa52edf45ab9",
-        "versionCode": 2115
+        "sha256": "10099d02871709b743053386f4b7c10beef9a5af23a3692a8c3aab128add643e",
+        "versionCode": 2117
       }
     }
   }
