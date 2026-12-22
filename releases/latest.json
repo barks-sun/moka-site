@@ -1,28 +1,28 @@
 {
-  "version": "0.8.4",
-  "buildNumber": 117,
-  "releasedAt": "2026-12-21",
+  "version": "0.8.5",
+  "buildNumber": 119,
+  "releasedAt": "2026-12-22",
   "releaseNotes": [
-    "在平板或宽屏窗口中，「拾页」可并排查看那年今日和阅读足迹，左右位置可拖动调整。双栏时，横向轮播会自动切换为叠卡。",
-    "搜索书摘或书架时，拼音选字前保留原列表。横屏输入时，搜索框不再被键盘遮挡。",
-    "按标签打开单本书时会保留筛选条件。删除整本书的书摘前，会提示总数和筛选范围外的条数。",
-    "AI 整理前可预览将要发送的书摘、想法和回响，整理时只会检索本次确认的内容。"
+    "支持导入 Kindle 的 My Clippings.txt 和笔记本 HTML，也可以直接粘贴剪贴内容。导入前可按书预览，合并重复划线并关联笔记。",
+    "打开自建书籍时不再反复提示找不到章节目录，刚选的排序方式也会保留。",
+    "「拾页」桌面小组件只展示书摘原文，个人想法和书评留在 App 内。",
+    "修复微信读书接口版本检查失败的问题，简化底部标签切换动效。"
   ],
   "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
   "android": {
     "packageId": "com.efonly.moka",
-    "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.4-117/moka-android-arm64-v8a.apk",
+    "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.5-119/moka-android-arm64-v8a.apk",
     "fileName": "moka-android-arm64-v8a.apk",
-    "sha256": "10099d02871709b743053386f4b7c10beef9a5af23a3692a8c3aab128add643e",
-    "checksumUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.4-117/SHA256SUMS.txt",
+    "sha256": "e67aab3f6427d3bcf6991f5d0f1527fd227c593919df7bdb2bbf94df4c466b6b",
+    "checksumUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.5-119/SHA256SUMS.txt",
     "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
     "packages": {
       "arm64-v8a": {
         "abi": "arm64-v8a",
-        "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.4-117/moka-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.5-119/moka-android-arm64-v8a.apk",
         "fileName": "moka-android-arm64-v8a.apk",
-        "sha256": "10099d02871709b743053386f4b7c10beef9a5af23a3692a8c3aab128add643e",
-        "versionCode": 2117
+        "sha256": "e67aab3f6427d3bcf6991f5d0f1527fd227c593919df7bdb2bbf94df4c466b6b",
+        "versionCode": 2119
       }
     }
   }
