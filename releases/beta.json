@@ -1,28 +1,28 @@
 {
-  "version": "0.8.4-beta.116",
-  "buildNumber": 116,
-  "releasedAt": "2026-12-15",
+  "version": "0.8.5-beta.118",
+  "buildNumber": 118,
+  "releasedAt": "2026-12-22",
   "releaseNotes": [
-    "搜索书摘和书架时，拼音选字前保留原列表。横屏输入时，搜索框不再被键盘挡住。",
-    "按标签筛选后打开一本书，会保留筛选条件。删除整本书的书摘前，会提示总数和筛选范围外的条数。",
-    "AI 整理前可预览将要发送的书摘、想法和回响。整理过程中只会检索本次确认的内容。",
-    "修复切换资料库后，部分页面仍显示原资料库书籍或书摘详情的问题。"
+    "修复微信读书接口版本检查失败的问题。",
+    "「拾页」桌面小组件只展示书摘原文，个人想法和书评留在 App 内，不再占用小组件页码。",
+    "简化底部标签切换动效，去掉图标周围重复的轮廓。",
+    "平板横屏时，「拾页」可并排查看那年今日和阅读足迹，在布局设置中拖动即可交换位置。"
   ],
   "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
   "android": {
     "packageId": "com.efonly.moka",
-    "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.4-beta.116-116/moka-android-arm64-v8a.apk",
+    "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.5-beta.118-118/moka-android-arm64-v8a.apk",
     "fileName": "moka-android-arm64-v8a.apk",
-    "sha256": "72fcb15b7d7d637dd036e372dc70398814a1d150a2a6727639c2d457476a8c3d",
-    "checksumUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.4-beta.116-116/SHA256SUMS.txt",
+    "sha256": "a00975248d81323cdbcbf3d6029e39bcc7e745eed65e8b586bcf0698da1b7c1b",
+    "checksumUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.5-beta.118-118/SHA256SUMS.txt",
     "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
     "packages": {
       "arm64-v8a": {
         "abi": "arm64-v8a",
-        "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.4-beta.116-116/moka-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.5-beta.118-118/moka-android-arm64-v8a.apk",
         "fileName": "moka-android-arm64-v8a.apk",
-        "sha256": "72fcb15b7d7d637dd036e372dc70398814a1d150a2a6727639c2d457476a8c3d",
-        "versionCode": 2116
+        "sha256": "a00975248d81323cdbcbf3d6029e39bcc7e745eed65e8b586bcf0698da1b7c1b",
+        "versionCode": 2118
       }
     }
   }

@@ -28,6 +28,8 @@ Android 最新版还支持查看和检查微信读书接口版本、拖动贴边
 
 Android 版支持桌面「那年今日」在两周离线窗口内跨日刷新，切换时区后跟随当地日期。点击书封可预览六种卡面风格。见[桌面回顾与风格选择](https://moka.efonly.cc/support.html#widget-daily-beta)。
 
+Android Beta 版的「拾页」桌面小组件只展示书摘原文，纯想法和书评留在墨卡内。带想法的书摘只显示原文，桌面页数可能少于应用内的「那年今日」。升级后打开一次墨卡即可刷新已有卡片。
+
 Android 正式版支持为每张拾页小组件单独选择漫读书籍或标签、查看匹配书摘数；漫读卡片与选书列表会复用墨卡已缓存的书封。六种卡面可开启玻璃效果，以半透明底色衬托文字；墨金保留暖白正文和金色书名。见[小组件范围与材质](https://moka.efonly.cc/support.html#widget-beta-roaming)。连接微信读书后可自动跟进完整导入书籍的新书摘，部分导入的书保留手动选导。参见[微信读书自动同步说明](https://moka.efonly.cc/support.html#weread-beta-sync)。
 
 Android 正式版在宽屏下可并排查看「那年今日」和「阅读足迹」，左右位置可拖动调整。双栏时横向轮播自动显示为叠卡，返回单栏后恢复原样。见[拾页布局说明](https://moka.efonly.cc/support.html#reading-layout)。
