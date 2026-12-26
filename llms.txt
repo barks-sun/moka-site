@@ -25,6 +25,8 @@ Android 最新版的微信读书书架默认同步全部书籍，也可使用「
 
 Android 最新版可在书籍详情将封面和自写寄语排成横版或竖版藏书票，提供九种配色并可选显示读完日期和序号底纹。参见[藏书票制作说明](https://moka.efonly.cc/support.html#bookplates)。
 
+Android Beta 可为缺少封面的书离线生成插画，也可[自选装帧或照片](https://moka.efonly.cc/support.html#book-cover-beta)。自定义装帧和照片裁切副本随墨卡备份保存。未读完的书也可在藏书票上自选日期和短词底纹，不改变阅读进度。
+
 Android 最新版还支持查看和检查微信读书接口版本、拖动贴边并记住悬浮按钮位置。开启自动检查后，冷启动会检查新版；更新提醒支持延后或跳过，下载支持进度查看、取消与重试。iOS 更新通过 App Store 提供，各平台新增功能以实际发布版本为准。
 
 Android 版支持桌面「那年今日」在两周离线窗口内跨日刷新，切换时区后跟随当地日期。点击书封可预览六种卡面风格。见[桌面回顾与风格选择](https://moka.efonly.cc/support.html#widget-daily-beta)。

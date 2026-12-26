@@ -1,28 +1,27 @@
 {
-  "version": "0.8.5-beta.118",
-  "buildNumber": 118,
-  "releasedAt": "2026-12-22",
+  "version": "0.8.6-beta.120",
+  "buildNumber": 120,
+  "releasedAt": "2026-12-26",
   "releaseNotes": [
-    "修复微信读书接口版本检查失败的问题。",
-    "「拾页」桌面小组件只展示书摘原文，个人想法和书评留在 App 内，不再占用小组件页码。",
-    "简化底部标签切换动效，去掉图标周围重复的轮廓。",
-    "平板横屏时，「拾页」可并排查看那年今日和阅读足迹，在布局设置中拖动即可交换位置。"
+    "缺少封面的书会自动配上插画。点书籍详情里的封面，可从 18 种样式中挑选，再调整配色、构图和字体。",
+    "可以用自己的照片做封面，裁好后保存。自定义封面会随墨卡备份一起恢复。",
+    "书还没读完，也能给藏书票选日期、写上「慢慢读」或「Again」等短词，不影响阅读进度。"
   ],
   "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
   "android": {
     "packageId": "com.efonly.moka",
-    "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.5-beta.118-118/moka-android-arm64-v8a.apk",
+    "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.6-beta.120-120/moka-android-arm64-v8a.apk",
     "fileName": "moka-android-arm64-v8a.apk",
-    "sha256": "a00975248d81323cdbcbf3d6029e39bcc7e745eed65e8b586bcf0698da1b7c1b",
-    "checksumUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.5-beta.118-118/SHA256SUMS.txt",
+    "sha256": "7baac55540d3324cb6b040ba8d70bedc0c63b831eb830d725300d998b52d0315",
+    "checksumUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.6-beta.120-120/SHA256SUMS.txt",
     "downloadPageUrl": "https://moka.efonly.cc/download.html#android",
     "packages": {
       "arm64-v8a": {
         "abi": "arm64-v8a",
-        "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.5-beta.118-118/moka-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/barks-sun/moka-site/releases/download/android-v0.8.6-beta.120-120/moka-android-arm64-v8a.apk",
         "fileName": "moka-android-arm64-v8a.apk",
-        "sha256": "a00975248d81323cdbcbf3d6029e39bcc7e745eed65e8b586bcf0698da1b7c1b",
-        "versionCode": 2118
+        "sha256": "7baac55540d3324cb6b040ba8d70bedc0c63b831eb830d725300d998b52d0315",
+        "versionCode": 2120
       }
     }
   }
